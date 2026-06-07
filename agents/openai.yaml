@@ -1,0 +1,4 @@
+interface:
+  display_name: "Tabletop RPG Reviewer"
+  short_description: "Design-first reviews for tabletop RPGs"
+  default_prompt: "Use $tabletop-rpg-reviewer to create a design-first recommendations document for this tabletop RPG material."
