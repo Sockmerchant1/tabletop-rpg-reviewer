@@ -19,11 +19,13 @@ The central question is: what is this material trying to do at the table, what b
    - **Early draft**: challenge premise, play loop, incentives, choices, structure, and mechanical support.
    - **Near-final**: focus on contradictions, usability, missing procedures, presentation, polish, and remaining structural faults.
 4. Spawn independent subagents for the relevant review passes. Use `references/subagent-briefs.md` for role briefs.
+   - If subagents are available but require user permission, ask for permission before continuing. Show the planned pass list and explain that the fallback is a lower-independence sequential review.
+   - If permission is denied, run the passes sequentially with strict separation and record that limitation in the recommendations document.
 5. Keep subagent outputs isolated until all passes return. Do not let one pass anchor another.
 6. Synthesise findings in a neutral, evidence-led voice. Preserve important disagreement and uncertainty.
 7. Save a Markdown recommendations document when a writable workspace exists. Use `outputs/rpg-review-{source-slug}-{date}.md` where practical. Summarise the top findings in chat.
 
-If no subagent tool is available, state that limitation and run the passes sequentially with strict separation.
+If no subagent tool is available, state that limitation and run the passes sequentially with strict separation. Do not treat a permission prompt as unavailability.
 
 ## Default Passes
 
